@@ -32,7 +32,10 @@ double GetArea(const double a, const double b);
  */
 double getDouble();
 
-
+/**
+ * @brief точка входа в программу
+ * @return возвращает 0
+ */
 int main()
 {
     printf("Enter the first cathetus: ");
