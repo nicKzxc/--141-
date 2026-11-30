@@ -15,7 +15,10 @@ double getDouble();
  * @return Вычисленное значение функции
  */
 double y(const double x);
-
+/**
+ * @brief точка входа в программу
+ * @return возвращает 0
+ */
 int main()
 {
     printf("Enter x: ");
