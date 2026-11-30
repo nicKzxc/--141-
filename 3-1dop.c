@@ -17,6 +17,10 @@ void Check_param(const int a);
  * @return Сумма цифр числа
  */
 int SumDigits(const int a);
+/**
+ * @brief точка входа в программу
+ * @return возвращает 0
+ */
 int main()
 {
     printf("Enter a: ");
