@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
+#include <float.h>
 
 /**
  * @brief Проверяет корректность введённых параметров
@@ -8,14 +9,14 @@
  * @param b Конечное значение аргумента
  * @param step Шаг табуляции
  */
-void Check_param(double a, double b, double step);
+void Check_param(const double a, const double b, const double step);
 /**
  * @brief Выполняет табуляцию заданной функции
  * @param a Начальное значение аргумента
  * @param b Конечное значение аргумента
  * @param step Шаг табуляции
  */
-void Tabulation(double a, double b, double step);
+void Tabulation(const double a, const double b, const double step);
 /**
  * @brief Считывает вещественное число с клавиатуры
  * @return Введённое вещественное число
@@ -45,7 +46,7 @@ int main()
     return 0;
 }
 
-void Check_param(double a, double b, double step)
+void Check_param(const double a, const double b, const double step)
 {
     if ((a>b) || (step<=0))
     {
@@ -55,9 +56,9 @@ void Check_param(double a, double b, double step)
         
 }
 
-void Tabulation(double a, double b, double step)
+void Tabulation(const double a, const double b, const double step)
 {
-    for (double x = a; x <= b + (step / 2); x += step)
+    for (double x = a; x <= b + DBL_EPSILON; x += step)
     {
         printf("x = %lf, y = %lf\n", x, y(x));
     }
