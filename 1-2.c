@@ -65,7 +65,7 @@ double GetArea(const double a, const double b)
 {
 
     return (a * b) / 2;
-}3
+}
 
 double getDouble()
 {
